@@ -1,0 +1,15 @@
+
+Hostel Room Allotment System
+
+Room Types:
+
+1. Single Sharing Room
+2. Double Sharing Room
+3. Triple Sharing Room
+
+Room Allotment Features:
+
+- Students can apply for rooms.
+- Wardens can check room availability.
+- Wardens can allot rooms to students.
+- Students can view their allotted room.
